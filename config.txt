@@ -1,0 +1,3 @@
+channels=#unix,#linux,#admin,#space
+admin=adminuser:slaptazodis123
+narratives_dir=narratives

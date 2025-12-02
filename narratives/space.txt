@@ -1,0 +1,6 @@
+mars=Mars is the fourth planet from the Sun.
+blackhole=A black hole's gravity is so strong, not even light escapes.
+nasa=NASA is the United States space agency.
+apollo=The Apollo missions took humans to the Moon.
+space=Space is a vast and mostly empty expanse.
+galaxy=A galaxy is a massive, gravitationally bound system of stars.

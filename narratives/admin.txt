@@ -1,0 +1,6 @@
+hello=Sveiki! Čia administratorius botas. Naudok /login <slaptažodis> kad prisijungtum.
+help=Galimos komandos: /login, /stop, /ignore <nick>, /topic <tema>
+login=!login <slaptažodis> - autentifikuoja administratorių
+stop=!stop - sustabdo visus botus
+ignore=!ignore <nick> - ignoruoja konkretų vartotoją
+topic=!topic <tema> - pakeičia visų botų temą (narrative failą)

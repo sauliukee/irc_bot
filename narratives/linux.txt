@@ -1,0 +1,5 @@
+hello=Hello, I am a Linux bot! How can I assist you with Linux topics?
+ls=The 'ls' command lists files and directories in Linux.
+bash=Bash is a default shell on many Linux distributions.
+kernel=The Linux kernel is the core part of Linux, managing hardware and system processes.
+distro=A Linux distribution is an operating system made from a Linux kernel and supporting software.

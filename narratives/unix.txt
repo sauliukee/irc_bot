@@ -1,0 +1,5 @@
+hello=Hello, I am a Unix bot! Feel free to ask me Unix questions.
+ls=The 'ls' command lists files in a directory in Unix systems.
+bash=Bash is available on Unix-like systems, but some prefer traditional shells like sh or csh.
+kernel=Traditional Unix systems have monolithic kernels.
+history=Unix was developed in the 1970s at AT&T’s Bell Labs.
